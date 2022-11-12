@@ -9,14 +9,14 @@ The qpslug() method returns a slugified text.
 ## Syntax
 
 ``` javascript
-qpfilters.qpslug(text)
+qpfilters.qpslug(value)
 ```
 
 ## Parameter Values
 
 | Parameter | Type | Description |
 | :--- | :--- | :--- |
-| _text_ | string | _Required_. A string. |
+| _value_ | string | _Required_. A string. |
 
 ## Returns
 
